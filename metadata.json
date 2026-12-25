@@ -1,0 +1,6 @@
+{
+  "name": "Aetheris — Generator Planet 3D Prosedural",
+  "description": "Generator planet 3D prosedural interaktif dengan algoritma permukaan, palet warna, atmosfer, cincin, bulan, dan meteor yang sepenuhnya acak berbasis seed.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
